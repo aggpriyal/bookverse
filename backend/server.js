@@ -9,7 +9,7 @@ const jwt = require("jsonwebtoken");
 const Book = require("./models/book");
 const User = require("./models/user");
 
-const app = express();
+const app = express();1
 
 const Order = require("./models/order");
 
@@ -31,7 +31,6 @@ app.use(
 app.get("/", (req, res) => {
     res.send("BookVerse backend is working");
 });
-
 
 // CREATE UPLOADS FOLDER IF IT DOES NOT EXIST
 const uploadFolder = path.join(__dirname, "uploads");
