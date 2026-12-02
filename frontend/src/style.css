@@ -39,9 +39,9 @@ input {
 }
 
 
-/* =========================================================
+/* 
    AMBIENT LIGHT
-========================================================= */
+ */
 
 .ambient {
     position: fixed;
@@ -66,9 +66,9 @@ input {
 }
 
 
-/* =========================================================
+/* 
    GRID BACKGROUND
-========================================================= */
+ */
 
 .grid-background {
     position: fixed;
@@ -91,9 +91,9 @@ input {
 }
 
 
-/* =========================================================
+/* 
    NAVBAR
-========================================================= */
+ */
 
 .navbar {
     height: 82px;
@@ -241,9 +241,9 @@ input {
 }
 
 
-/* =========================================================
+/* 
    HERO
-========================================================= */
+ */
 
 .hero {
     min-height: calc(100vh - 82px);
@@ -283,9 +283,9 @@ input {
 }
 
 
-/* =========================================================
+/* 
    HERO COPY
-========================================================= */
+ */
 
 .hero-copy {
     position: relative;
@@ -411,9 +411,9 @@ input {
 }
 
 
-/* =========================================================
+/* 
    HERO ART
-========================================================= */
+ */
 
 .hero-art {
     height: 700px;
@@ -453,9 +453,9 @@ input {
 }
 
 
-/* =========================================================
+/* 
    MAIN BOOK
-========================================================= */
+ */
 
 .floating-book {
     position: absolute;
@@ -629,9 +629,9 @@ input {
 }
 
 
-/* =========================================================
+/* 
    SECONDARY BOOKS
-========================================================= */
+ */
 
 .book-secondary {
     width: 155px;
@@ -741,9 +741,9 @@ input {
 }
 
 
-/* =========================================================
+/* 
    FLOATING INDEX
-========================================================= */
+ */
 
 .floating-index {
     position: absolute;
@@ -774,9 +774,9 @@ input {
 }
 
 
-/* =========================================================
+/* 
    ROTATING TEXT
-========================================================= */
+ */
 
 .rotating-text {
     position: absolute;
@@ -824,9 +824,9 @@ input {
 }
 
 
-/* =========================================================
+/* 
    MARQUEE
-========================================================= */
+ */
 
 .marquee {
     overflow: hidden;
@@ -876,9 +876,9 @@ input {
 }
 
 
-/* =========================================================
+/* 
    INTRO
-========================================================= */
+ */
 
 .intro-section {
     min-height: 720px;
@@ -982,9 +982,9 @@ input {
 }
 
 
-/* =========================================================
+/* 
    UNIVERSE
-========================================================= */
+ */
 
 .universe {
     padding: 120px 7% 180px;
@@ -1051,9 +1051,9 @@ input {
 }
 
 
-/* =========================================================
+/* 
    BOOK WALL
-========================================================= */
+ */
 
 .book-wall {
     height: 700px;
@@ -1297,9 +1297,9 @@ input {
 }
 
 
-/* =========================================================
+/* 
    QUOTE
-========================================================= */
+ */
 
 .quote-section {
     height: 800px;
@@ -1386,9 +1386,9 @@ input {
 }
 
 
-/* =========================================================
+/* 
    FINAL
-========================================================= */
+ */
 
 .final-section {
     height: 850px;
@@ -1495,9 +1495,9 @@ input {
 }
 
 
-/* =========================================================
+/* 
    POPUP
-========================================================= */
+ */
 
 .popup {
     display: none;
@@ -1516,6 +1516,9 @@ input {
     backdrop-filter: blur(18px);
 
     padding: 20px;
+}
+.popup.active {
+    display: flex;
 }
 
 .popup-box {
@@ -1735,9 +1738,9 @@ input {
 }
 
 
-/* =========================================================
+/* 
    FOOTER
-========================================================= */
+ */
 footer {
     padding: 25px 5% 15px;
     margin-top: 35px;
@@ -1763,9 +1766,9 @@ footer {
 }
 
 
-/* =========================================================
+/* 
    RESPONSIVE — MAIN WEBSITE
-========================================================= */
+ */
 
 @media (max-width: 1000px) {
 
@@ -1947,9 +1950,9 @@ footer {
 }
 
 
-/* =========================================================
+/* 
    BOOKS PAGE — COMPACT POPULAR READS
-========================================================= */
+ */
 
 .books-page {
     min-height: 100vh;
@@ -1968,9 +1971,9 @@ footer {
 }
 
 
-/* =========================================================
+/* 
    TOP AREA
-========================================================= */
+ */
 
 .popular-top {
     display: flex;
@@ -2013,9 +2016,9 @@ footer {
 }
 
 
-/* =========================================================
+/* 
    SMALLER HEADING
-========================================================= */
+ */
 
 .popular-title h1 {
     font-family: "Playfair Display", serif;
@@ -2048,9 +2051,9 @@ footer {
 }
 
 
-/* =========================================================
+/* 
    COLLECTION NUMBER
-========================================================= */
+ */
 
 .collection-meta {
     display: flex;
@@ -2099,9 +2102,9 @@ footer {
 }
 
 
-/* =========================================================
+/* 
    COLLECTION LINE
-========================================================= */
+ */
 
 .collection-line {
     display: flex;
@@ -2138,9 +2141,9 @@ footer {
 }
 
 
-/* =========================================================
+/* 
    BOOK GRID
-========================================================= */
+ */
 
 #book-container {
     display: grid;
@@ -2152,9 +2155,9 @@ footer {
 }
 
 
-/* =========================================================
+/* 
    BOOK CARD — REDUCED
-========================================================= */
+ */
 
 .book-card {
     position: relative;
@@ -2201,9 +2204,9 @@ footer {
 }
 
 
-/* =========================================================
+/* 
    BOOK COVER — REDUCED SIZE
-========================================================= */
+ */
 
 .book-cover {
     /* REDUCED FROM 390px TO 320px */
@@ -2237,9 +2240,9 @@ footer {
 }
 
 
-/* =========================================================
+/* 
    BOOK COVER EFFECTS
-========================================================= */
+ */
 
 .book-cover::before {
     content: "";
@@ -2278,9 +2281,9 @@ footer {
 }
 
 
-/* =========================================================
+/* 
    BOOK IMAGE
-========================================================= */
+ */
 
 .book-cover img {
     width: 100%;
@@ -2305,9 +2308,9 @@ footer {
 }
 
 
-/* =========================================================
+/* 
    BOOK INFORMATION — COMPACT
-========================================================= */
+ */
 
 .book-card h2 {
     margin-top: 17px;
@@ -2348,9 +2351,9 @@ footer {
 }
 
 
-/* =========================================================
+/* 
    ADD TO CART
-========================================================= */
+ */
 
 .book-card button {
     position: absolute;
@@ -2397,9 +2400,9 @@ footer {
 }
 
 
-/* =========================================================
+/* 
    BOOKS PAGE RESPONSIVE
-========================================================= */
+ */
 
 @media (max-width: 1050px) {
 
@@ -2462,9 +2465,9 @@ footer {
 }
 
 
-/* =========================================================
+/* 
    CART PAGE — COMPACT EDITORIAL DESIGN
-========================================================= */
+ */
 
 .cart-page {
     min-height: 100vh;
@@ -2483,9 +2486,9 @@ footer {
 }
 
 
-/* =========================================================
+/* 
    CART HEADER
-========================================================= */
+ */
 
 .cart-top {
     display: flex;
@@ -2558,9 +2561,9 @@ footer {
 }
 
 
-/* =========================================================
+/* 
    CART NUMBER
-========================================================= */
+ */
 
 .cart-number {
     display: flex;
@@ -2599,9 +2602,9 @@ footer {
 }
 
 
-/* =========================================================
+/* 
    CART LINE
-========================================================= */
+ */
 
 .cart-line {
     display: flex;
@@ -2638,9 +2641,9 @@ footer {
 }
 
 
-/* =========================================================
+/* 
    CART ITEMS
-========================================================= */
+ */
 
 #cart-items {
     display: flex;
@@ -2651,9 +2654,9 @@ footer {
 }
 
 
-/* =========================================================
+/* 
    INDIVIDUAL CART ITEM
-========================================================= */
+ */
 
 .cart-item {
     position: relative;
@@ -2698,9 +2701,9 @@ footer {
 }
 
 
-/* =========================================================
+/* 
    CART LEFT SIDE
-========================================================= */
+ */
 
 .cart-item > div:first-child {
     display: flex;
@@ -2741,9 +2744,9 @@ footer {
 }
 
 
-/* =========================================================
+/* 
    QUANTITY CONTROLS
-========================================================= */
+ */
 
 .cart-item > div:last-child {
     display: flex;
@@ -2787,9 +2790,9 @@ footer {
 }
 
 
-/* =========================================================
+/* 
    REMOVE BUTTON
-========================================================= */
+ */
 
 .cart-item > div:last-child button:last-child {
     margin-left: 18px;
@@ -2820,9 +2823,9 @@ footer {
 }
 
 
-/* =========================================================
+/* 
    EMPTY CART
-========================================================= */
+ */
 
 #cart-items > p {
     min-height: 220px;
@@ -2846,9 +2849,9 @@ footer {
 }
 
 
-/* =========================================================
+/* 
    CART SUMMARY
-========================================================= */
+ */
 
 .cart-summary {
     display: grid;
@@ -2871,9 +2874,9 @@ footer {
 }
 
 
-/* =========================================================
+/* 
    SUMMARY LABEL
-========================================================= */
+ */
 
 .summary-label span {
     color: var(--acid);
@@ -2896,9 +2899,9 @@ footer {
 }
 
 
-/* =========================================================
+/* 
    TOTAL
-========================================================= */
+ */
 
 .summary-content {
     text-align: right;
@@ -2931,9 +2934,9 @@ footer {
 }
 
 
-/* =========================================================
+/* 
    CLEAR BUTTON
-========================================================= */
+ */
 
 #clear-cart {
     padding: 13px 18px;
@@ -2976,9 +2979,9 @@ footer {
 }
 
 
-/* =========================================================
+/* 
    CART RESPONSIVE
-========================================================= */
+ */
 
 @media (max-width: 800px) {
 
@@ -4006,4 +4009,930 @@ footer {
         flex-direction: column;
     }
 
+}
+
+.book-card button:disabled {
+    background: var(--acid);
+    color: var(--black);
+    opacity: 0.85;
+    cursor: default;
+}
+
+.book-card button:disabled::after {
+    content: "";
+}
+
+.card-message {
+    position: static;
+    margin-top: 12px;
+    color: #d99a78 !important;
+    font-size: 10px !important;
+    letter-spacing: 0;
+    text-transform: none;
+}
+
+
+/* ==============================
+   MY ORDERS PAGE
+============================== */
+
+.orders-page {
+    min-height: 80vh;
+    padding: 70px 5%;
+    background: #070909;
+    color: #f2f0e9;
+}
+
+.orders-heading {
+    margin-bottom: 55px;
+}
+
+.orders-label,
+.order-small-label {
+    color: #c7ff45;
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.orders-heading h1 {
+    color: #f2f0e9;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 6vw, 68px);
+    margin: 15px 0;
+}
+
+.orders-heading h1 i {
+    color: #c7ff45;
+}
+
+.orders-heading > p {
+    color: #a5aaa3;
+}
+
+/* Order count */
+
+.orders-count {
+    color: #c7ff45;
+    font-size: 13px;
+    letter-spacing: 1px;
+    margin-bottom: 14px;
+}
+
+/* Main order card */
+
+.orders-page .order-card {
+    background: #101714 !important;
+    color: #f2f0e9 !important;
+    border: 1px solid #26352d;
+    border-radius: 14px;
+    padding: 28px;
+    margin-bottom: 28px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.2);
+}
+
+/* Order information at the top */
+
+.orders-page .order-top {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding-bottom: 22px;
+    border-bottom: 1px solid #29372f;
+}
+
+.orders-page .order-top p {
+    color: #f2f0e9 !important;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+/* Individual books */
+
+.orders-page .order-items {
+    padding: 10px 0;
+}
+
+.orders-page .order-item {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 18px 0;
+    border-bottom: 1px solid #26352d;
+}
+
+.orders-page .order-item:last-child {
+    border-bottom: none;
+}
+
+/* Book symbol */
+
+.orders-page .order-book-symbol {
+    width: 48px;
+    height: 62px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #c7ff45;
+    color: #101714 !important;
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+/* Book details */
+
+.orders-page .order-book-info {
+    flex: 1;
+}
+
+.orders-page .order-book-info h3 {
+    color: #f2f0e9 !important;
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    margin: 0 0 5px;
+}
+
+.orders-page .order-book-info p {
+    color: #a5aaa3 !important;
+    font-size: 13px;
+    margin: 0 0 5px;
+}
+
+.orders-page .order-book-info span {
+    color: #c7ff45 !important;
+    font-size: 12px;
+}
+
+.orders-page .order-book-price {
+    color: #f2f0e9 !important;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+/* Order status */
+
+.orders-page .order-status {
+    color: #c7ff45 !important;
+}
+
+/* Delivery details */
+
+.orders-page .order-bottom {
+    border-top: 1px solid #29372f;
+    padding-top: 20px;
+    margin-top: 5px;
+}
+
+.orders-page .order-bottom span {
+    color: #c7ff45;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+}
+
+.orders-page .order-bottom p {
+    color: #f2f0e9 !important;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+/* Empty and loading states */
+
+.orders-page .orders-empty {
+    background: #101714;
+    border: 1px solid #26352d;
+    border-radius: 12px;
+    padding: 55px 25px;
+    text-align: center;
+}
+
+.orders-page .orders-empty h2 {
+    color: #f2f0e9;
+    font-family: 'Playfair Display', serif;
+}
+
+.orders-page .orders-empty p,
+.orders-page .orders-message {
+    color: #a5aaa3;
+}
+
+.orders-page .orders-link {
+    display: inline-block;
+    margin-top: 20px;
+    color: #c7ff45;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.orders-page .orders-retry {
+    background: #c7ff45;
+    color: #101714;
+    border: none;
+    padding: 12px 22px;
+    cursor: pointer;
+}
+
+/* Responsive layout */
+
+@media (max-width: 700px) {
+    .orders-page {
+        padding: 45px 5%;
+    }
+
+    .orders-page .order-card {
+        padding: 18px;
+    }
+
+    .orders-page .order-top {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 22px;
+    }
+
+    .orders-page .order-item {
+        gap: 12px;
+    }
+
+    .orders-page .order-book-info h3 {
+        font-size: 16px;
+    }
+
+    .orders-page .order-book-price {
+        font-size: 13px;
+    }
+}
+
+/* Actual book covers in My Orders */
+
+.orders-page .order-book-cover {
+    width: 65px;
+    height: 88px;
+    flex-shrink: 0;
+    overflow: hidden;
+    border-radius: 5px;
+    background: #1c2821;
+    border: 1px solid #35463a;
+}
+
+.orders-page .order-book-cover img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+}
+
+@media (max-width: 700px) {
+    .orders-page .order-book-cover {
+        width: 52px;
+        height: 72px;
+    }
+}
+
+/* ==================================
+   EXPLORE PAGE - FULL WIDTH LAYOUT
+================================== */
+
+.books-page {
+    width: 100%;
+    min-height: 100vh;
+    background: var(--black);
+}
+
+/* Filter bar */
+
+.explore-filter-bar {
+    width: 100%;
+    min-height: 53px;
+    padding: 10px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    border-bottom: 1px solid var(--line);
+    background: #090d0b;
+}
+
+.browse-label {
+    color: #777e77;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.explore-filter-controls {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 28px;
+}
+
+.explore-filter-controls select {
+    min-width: 125px;
+    padding: 9px 12px;
+    background: transparent;
+    color: var(--white);
+    border: 1px solid transparent;
+    outline: none;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.explore-filter-controls select:hover,
+.explore-filter-controls select:focus {
+    border-color: var(--acid);
+}
+
+.explore-filter-controls select option {
+    background: #101714;
+    color: #f2f0e9;
+}
+
+/* Proceed to cart */
+
+.proceed-cart-button {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 11px 15px;
+    background: var(--acid);
+    color: #080b09;
+    border: 1px solid var(--acid);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: .3s ease;
+}
+
+.proceed-cart-button span {
+    min-width: 19px;
+    height: 19px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #080b09;
+    color: var(--acid);
+    font-size: 10px;
+}
+
+.proceed-cart-button:hover:not(:disabled) {
+    background: transparent;
+    color: var(--acid);
+}
+
+.proceed-cart-button:disabled {
+    opacity: .4;
+    cursor: not-allowed;
+}
+
+/* Wider collection area */
+
+.popular-section {
+    width: 90%;
+    max-width: none;
+    margin: 0 auto;
+    padding: 70px 0 120px;
+}
+
+/* No results */
+
+.no-books-found {
+    padding: 90px 20px;
+    text-align: center;
+    border: 1px solid var(--line);
+}
+
+.no-books-found h2 {
+    color: var(--white);
+    font-family: "Playfair Display", serif;
+    font-size: 32px;
+    font-weight: 400;
+}
+
+.no-books-found p {
+    color: var(--muted);
+    margin-top: 12px;
+    font-size: 12px;
+}
+
+.no-books-found button {
+    margin-top: 25px;
+    padding: 12px 20px;
+    background: var(--acid);
+    color: #080b09;
+    border: none;
+    cursor: pointer;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+/* Responsive */
+
+@media (max-width: 700px) {
+    .explore-filter-bar {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 16px 5%;
+    }
+
+    .explore-filter-controls {
+        width: 100%;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .explore-filter-controls select {
+        flex: 1;
+        min-width: 120px;
+    }
+
+    .proceed-cart-button {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .popular-section {
+        width: 90%;
+        padding-top: 50px;
+    }
+
+    #book-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 35px 18px;
+    }
+
+    .book-cover {
+        height: 230px;
+    }
+}
+
+@media (max-width: 430px) {
+    #book-container {
+        grid-template-columns: 1fr;
+    }
+
+    .book-cover {
+        height: 340px;
+    }
+}
+
+/* FIX: REMOVE EXPLORE PAGE WIDTH RESTRICTION */
+
+.books-page {
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.books-page .popular-section {
+    width: 94% !important;
+    max-width: none !important;
+    margin: 0 auto !important;
+}
+
+/* Keep mobile spacing comfortable */
+@media (max-width: 700px) {
+    .books-page .popular-section {
+        width: 90% !important;
+    }
+}
+
+
+/* =================================
+   BOOKVERSE DISCOVERY QUIZ
+================================= */
+
+.quiz-page {
+    min-height: 75vh;
+    padding: 70px 6%;
+    background: #070909;
+    color: #f2f0e9;
+}
+
+.quiz-container {
+    max-width: 850px;
+    margin: auto;
+}
+
+.quiz-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.quiz-heading > span,
+.quiz-result > span {
+    color: #c7ff45;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.quiz-heading h1 {
+    color: #f2f0e9;
+    font-family: "Playfair Display", serif;
+    font-size: clamp(38px, 6vw, 58px);
+    margin: 15px 0;
+}
+
+.quiz-heading h1 i {
+    color: #c7ff45;
+    font-weight: 400;
+}
+
+.quiz-heading p {
+    color: #a5aaa3;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* Intro */
+
+.quiz-intro {
+    padding: 40px 30px;
+    text-align: center;
+    border: 1px solid #29372f;
+    background: #101714;
+}
+
+.quiz-intro-number {
+    color: #c7ff45;
+    font-family: "Playfair Display", serif;
+    font-size: 75px;
+}
+
+.quiz-intro h2 {
+    color: #f2f0e9;
+    font-family: "Playfair Display", serif;
+    font-size: 26px;
+    font-weight: 400;
+}
+
+.quiz-intro > p {
+    color: #a5aaa3;
+    font-size: 13px;
+    margin: 14px 0 25px;
+}
+
+/* Progress */
+
+.quiz-progress-info {
+    display: flex;
+    justify-content: space-between;
+    color: #c7ff45;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+}
+
+.quiz-progress-track {
+    height: 3px;
+    background: #29372f;
+}
+
+.quiz-progress-fill {
+    height: 100%;
+    background: #c7ff45;
+    transition: width .3s ease;
+}
+
+/* Questions */
+
+.quiz-question {
+    padding: 35px 0;
+}
+
+.quiz-question h2 {
+    color: #f2f0e9;
+    font-family: "Playfair Display", serif;
+    font-size: 25px;
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+
+.quiz-options {
+    display: grid;
+    gap: 10px;
+}
+
+.quiz-option {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 17px 18px;
+    border: 1px solid #29372f;
+    background: #101714;
+    color: #d8dcd5;
+    cursor: pointer;
+    transition: .2s ease;
+    font-size: 13px;
+}
+
+.quiz-option:hover,
+.quiz-option.selected {
+    border-color: #c7ff45;
+    background: #17221b;
+}
+
+.quiz-option input {
+    accent-color: #c7ff45;
+}
+
+.quiz-option-letter {
+    color: #c7ff45;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+/* Navigation buttons */
+
+.quiz-navigation,
+.quiz-result-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.quiz-button {
+    padding: 15px 22px;
+    background: #c7ff45;
+    color: #080b09;
+    border: 1px solid #c7ff45;
+    cursor: pointer;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    transition: .2s ease;
+}
+
+.quiz-button:hover:not(:disabled) {
+    background: transparent;
+    color: #c7ff45;
+}
+
+.quiz-button:disabled {
+    opacity: .4;
+    cursor: not-allowed;
+}
+
+.quiz-button span {
+    margin-left: 12px;
+}
+
+.quiz-back-button {
+    padding: 14px 18px;
+    background: transparent;
+    color: #f2f0e9;
+    border: 1px solid #35443a;
+    cursor: pointer;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.quiz-back-button:disabled {
+    opacity: .3;
+    cursor: not-allowed;
+}
+
+/* Result */
+
+.quiz-result {
+    padding: 35px 20px;
+    text-align: center;
+    border: 1px solid #29372f;
+    background: #101714;
+}
+
+.quiz-result h2 {
+    color: #c7ff45;
+    font-family: "Playfair Display", serif;
+    font-size: 42px;
+    font-weight: 400;
+    margin: 15px 0;
+}
+
+.quiz-result > p {
+    max-width: 600px;
+    margin: auto;
+    color: #b5bcb4;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.quiz-result-genre {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 30px auto;
+    color: #a5aaa3;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.quiz-result-genre strong {
+    color: #c7ff45;
+    font-size: 18px;
+}
+
+.quiz-score-list {
+    max-width: 550px;
+    margin: 30px auto;
+    display: grid;
+    gap: 15px;
+}
+
+.quiz-score-row {
+    display: grid;
+    grid-template-columns: 120px 1fr 40px;
+    align-items: center;
+    gap: 12px;
+    color: #d8dcd5;
+    font-size: 11px;
+    text-transform: capitalize;
+}
+
+.quiz-score-row > div {
+    height: 5px;
+    background: #29372f;
+}
+
+.quiz-score-row > div span {
+    display: block;
+    height: 100%;
+    background: #c7ff45;
+}
+
+.quiz-score-row strong {
+    color: #c7ff45;
+}
+
+.quiz-recommendation-heading {
+    color: #c7ff45;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin: 45px 0 20px;
+}
+
+.quiz-recommendations {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.quiz-recommendation img {
+    width: 100%;
+    height: 210px;
+    object-fit: contain;
+    background: #080b09;
+}
+
+.quiz-recommendation h4 {
+    color: #f2f0e9;
+    margin-top: 12px;
+    font-family: "Playfair Display", serif;
+}
+
+.quiz-recommendation p {
+    color: #a5aaa3;
+    font-size: 11px;
+    margin-top: 5px;
+}
+
+/* Previous attempts */
+
+.quiz-history {
+    margin-top: 45px;
+    text-align: left;
+    border-top: 1px solid #29372f;
+    padding-top: 25px;
+}
+
+.quiz-history h3 {
+    color: #c7ff45;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.quiz-history-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 16px 0;
+    border-bottom: 1px solid #29372f;
+}
+
+.quiz-history-item span,
+.quiz-history-item small {
+    color: #a5aaa3;
+    font-size: 10px;
+}
+
+.quiz-history-item p {
+    color: #f2f0e9;
+    margin: 5px 0;
+    font-family: "Playfair Display", serif;
+    font-size: 17px;
+}
+
+.quiz-history-item button {
+    background: transparent;
+    color: #c7ff45;
+    border: none;
+    cursor: pointer;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .quiz-page {
+        padding: 45px 5%;
+    }
+
+    .quiz-intro {
+        padding: 30px 18px;
+    }
+
+    .quiz-question h2 {
+        font-size: 21px;
+    }
+
+    .quiz-navigation,
+    .quiz-result-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .quiz-recommendations {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .quiz-recommendation img {
+        height: 160px;
+    }
+
+    .quiz-score-row {
+        grid-template-columns: 95px 1fr 35px;
+    }
+}
+
+.quiz-home-promo {
+    padding: 100px 8%;
+    text-align: center;
+    border-top: 1px solid #26352d;
+    background: #0d1110;
+}
+
+.quiz-home-promo > span {
+    color: #c7ff45;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.quiz-home-promo h2 {
+    margin: 22px 0;
+    color: #f2f0e9;
+    font-family: "Playfair Display", serif;
+    font-size: clamp(35px, 5vw, 55px);
+    font-weight: 400;
+}
+
+.quiz-home-promo h2 i {
+    color: #c7ff45;
+}
+
+.quiz-home-promo p {
+    color: #a5aaa3;
+    font-size: 13px;
+    line-height: 1.8;
+    max-width: 520px;
+    margin: 0 auto 25px;
+}
+
+.quiz-home-promo a {
+    display: inline-block;
+    padding: 15px 22px;
+    background: #c7ff45;
+    color: #080b09;
+    text-decoration: none;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.quiz-home-promo a strong {
+    margin-left: 12px;
 }

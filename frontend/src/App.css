@@ -1,0 +1,90 @@
+#root {
+  min-height: 100vh;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+
+
+.no-image {
+  color: #8292a5;
+  font-size: 13px;
+}
+
+/* Books Page */
+
+.books-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 50px 24px;
+}
+
+.books-heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.books-heading h1 {
+  font-size: 36px;
+  color: #294e78;
+  margin-bottom: 10px;
+}
+
+.books-heading p {
+  color: #758397;
+}
+
+.no-image {
+  color: #8292a5;
+  font-size: 13px;
+}
+
+
+.card-message {
+  margin-top: 8px;
+  color: #bd5757 !important;
+  font-size: 12px !important;
+}
+
+.page-message {
+  text-align: center;
+  padding: 60px 20px;
+  color: #52677e;
+}
+
+.error-message {
+  color: #bd5757;
+}
+
+@media (max-width: 900px) {
+  .books-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .books-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .books-page {
+    padding: 30px 14px;
+  }
+
+  .books-heading h1 {
+    font-size: 28px;
+  }
+
+  .book-card-image {
+    height: 180px;
+  }
+}
+
+@media (max-width: 380px) {
+  .books-grid {
+    grid-template-columns: 1fr;
+  }
+}

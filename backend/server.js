@@ -76,9 +76,13 @@ app.get("/api/books", async (req, res) => {
     try {
         const books = await Book.find();
         res.json(books);
+
     } catch (error) {
+        console.error("BOOK FETCH ERROR:", error);
+
         res.status(500).json({
-            message: "Error fetching books"
+            message: "Error fetching books",
+            error: error.message
         });
     }
 });
